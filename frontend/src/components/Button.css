@@ -1,0 +1,109 @@
+.ipdf-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-weight: var(--weight-medium);
+  line-height: 1;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.ipdf-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ipdf-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.ipdf-btn--sm {
+  height: 32px;
+  padding: 0 var(--space-3);
+  font-size: var(--text-xs);
+  border-radius: var(--radius-sm);
+}
+
+.ipdf-btn--md {
+  height: 38px;
+  padding: 0 var(--space-4);
+  font-size: var(--text-sm);
+}
+
+.ipdf-btn--lg {
+  height: 44px;
+  padding: 0 var(--space-5);
+  font-size: var(--text-base);
+  border-radius: var(--radius-lg);
+}
+
+.ipdf-btn--full {
+  width: 100%;
+}
+
+/* Variants */
+.ipdf-btn--primary {
+  background: var(--gradient-accent);
+  color: var(--color-accent-contrast);
+  box-shadow: var(--shadow-xs), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.ipdf-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: var(--shadow-sm), 0 4px 14px -4px rgba(13, 122, 95, 0.42);
+}
+
+.ipdf-btn--secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+
+.ipdf-btn--secondary:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+  border-color: var(--color-border-strong);
+}
+
+.ipdf-btn--ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+
+.ipdf-btn--ghost:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.ipdf-btn--danger {
+  background: var(--color-danger);
+  color: #ffffff;
+  box-shadow: var(--shadow-xs);
+}
+
+.ipdf-btn--danger:hover:not(:disabled) {
+  background: var(--color-danger-hover);
+}
+
+.ipdf-btn--danger:focus-visible {
+  box-shadow: var(--shadow-focus-danger);
+}
+
+.ipdf-btn__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}

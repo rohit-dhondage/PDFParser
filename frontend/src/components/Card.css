@@ -1,0 +1,32 @@
+.ipdf-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xs);
+  transition:
+    border-color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-base);
+}
+
+.ipdf-card--pad-none {
+  padding: 0;
+}
+
+.ipdf-card--pad-sm {
+  padding: var(--space-4);
+}
+
+.ipdf-card--pad-md {
+  padding: var(--space-5);
+}
+
+.ipdf-card--pad-lg {
+  padding: var(--space-6);
+}
+
+.ipdf-card--interactive:hover {
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}

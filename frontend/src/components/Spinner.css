@@ -1,0 +1,33 @@
+.ipdf-spinner {
+  display: inline-block;
+  border-style: solid;
+  border-color: currentColor;
+  border-right-color: transparent;
+  border-radius: var(--radius-full);
+  animation: ipdf-spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+.ipdf-spinner--xs {
+  width: 12px;
+  height: 12px;
+  border-width: 1.75px;
+}
+
+.ipdf-spinner--sm {
+  width: 16px;
+  height: 16px;
+  border-width: 2px;
+}
+
+.ipdf-spinner--md {
+  width: 22px;
+  height: 22px;
+  border-width: 2.25px;
+}
+
+.ipdf-spinner--lg {
+  width: 32px;
+  height: 32px;
+  border-width: 3px;
+}

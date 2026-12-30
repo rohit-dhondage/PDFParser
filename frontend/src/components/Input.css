@@ -1,0 +1,116 @@
+.ipdf-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ipdf-field__label {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+}
+
+.ipdf-field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ipdf-field__input {
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.ipdf-field__input::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.ipdf-field__input:hover:not(:disabled) {
+  border-color: var(--color-border-strong);
+}
+
+.ipdf-field__input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-focus);
+}
+
+.ipdf-field__input:disabled {
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+}
+
+.ipdf-field__input--has-left {
+  padding-left: 38px;
+}
+
+.ipdf-field__input--has-right {
+  padding-right: 40px;
+}
+
+.ipdf-field__input--error {
+  border-color: var(--color-danger);
+}
+
+.ipdf-field__input--error:focus {
+  border-color: var(--color-danger);
+  box-shadow: var(--shadow-focus-danger);
+}
+
+.ipdf-field__icon-left {
+  position: absolute;
+  left: 12px;
+  display: inline-flex;
+  color: var(--color-text-subtle);
+  pointer-events: none;
+}
+
+.ipdf-field__action-right {
+  position: absolute;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ipdf-field__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.ipdf-field__toggle:hover {
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.ipdf-field__hint {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.ipdf-field__error {
+  font-size: var(--text-xs);
+  color: var(--color-danger);
+  line-height: var(--leading-snug);
+}

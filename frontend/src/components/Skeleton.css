@@ -1,0 +1,20 @@
+.ipdf-skeleton {
+  display: block;
+  background: linear-gradient(
+    90deg,
+    var(--color-skeleton-base) 25%,
+    var(--color-skeleton-highlight) 50%,
+    var(--color-skeleton-base) 75%
+  );
+  background-size: 200% 100%;
+  animation: ipdf-shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+}
+
+.ipdf-skeleton--circle {
+  border-radius: var(--radius-full);
+}
+
+.ipdf-skeleton--rect {
+  border-radius: var(--radius-lg);
+}

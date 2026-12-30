@@ -1,0 +1,61 @@
+.ipdf-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ipdf-icon-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ipdf-icon-btn--sm {
+  width: 28px;
+  height: 28px;
+}
+
+.ipdf-icon-btn--md {
+  width: 34px;
+  height: 34px;
+}
+
+.ipdf-icon-btn--lg {
+  width: 40px;
+  height: 40px;
+}
+
+.ipdf-icon-btn--ghost:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.ipdf-icon-btn--subtle {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.ipdf-icon-btn--subtle:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+  border-color: var(--color-border-strong);
+  color: var(--color-text);
+}
+
+.ipdf-icon-btn--danger:hover:not(:disabled) {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.ipdf-icon-btn--danger:focus-visible {
+  box-shadow: var(--shadow-focus-danger);
+}

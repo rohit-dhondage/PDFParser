@@ -1,0 +1,38 @@
+.ipdf-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  border-radius: var(--radius-xl);
+  border: 1px dashed var(--color-border-strong);
+  background: var(--color-surface);
+  animation: ipdf-fade-in var(--transition-slow);
+}
+
+.ipdf-empty__visual {
+  margin-bottom: var(--space-5);
+  color: var(--color-accent);
+}
+
+.ipdf-empty__title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.ipdf-empty__desc {
+  max-width: 420px;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-normal);
+  margin-bottom: var(--space-5);
+}
+
+.ipdf-empty__action {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
